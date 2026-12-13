@@ -805,7 +805,7 @@ C-----LIST DATA RETRIEVED FOR EACH REQUEST.
   500 FORMAT(' Output Filename'/1X,72('-')/
      1 1X,A72/1X,72('-'))
   510 FORMAT(
-     1 18H Merged File Label/1X,72('-')/1X,2A4,A3,13A4,A3,I4/
+     1 ' Merged File Label'/1X,72('-')/1X,2A4,A3,13A4,A3,I4/
      2 1X,72('-'))
   520 FORMAT(1X,72('-')/' Unit Input Filenames'/1X,72('-'))
   530 FORMAT(I5,1X,A72)
