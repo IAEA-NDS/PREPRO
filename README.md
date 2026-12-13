@@ -45,7 +45,7 @@ build files are included in the distribution.
 
 ### Installation
 
-These installation instructions have been only tested on Linux and MacOS.
+These installation instructions have only been tested on Linux and MacOS.
 Assuming that *git*, *GNU make*, *GNU Fortran*, *GNU gcc* 
 and *Xlib* (libX11) or compatible XQuartz X.Org are installed on your system, 
 run the following commands from your command line:
@@ -101,13 +101,13 @@ for installation:
     # alternatively:
     # sudo apptainer build prepro.sif apptainer_PREPRO.def
 ```
-The same verification script as described above in the convential
+The same verification script as described above in the conventional
 installation can be used to verify the proper working:
 ```
     apptainer run prepro.sif test
 ```
 
-The PREPRO codes can be exetued by
+The PREPRO codes can be executed by
 ```
     apptainer run prepro.sif <PREPRO-CODE>
 ```
