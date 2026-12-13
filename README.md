@@ -50,6 +50,7 @@ Assuming that *git*, *GNU make*, *GNU Fortran*, *GNU gcc*
 and *Xlib* (libX11) or compatible XQuartz X.Org are installed on your system, 
 run the following commands from your command line:
 ```
+    git clone https://github.com/IAEA-NDS/PREPRO.git
     cd PREPRO/source
     make
     make install
