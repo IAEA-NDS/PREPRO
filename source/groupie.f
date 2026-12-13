@@ -4367,7 +4367,7 @@ C-----DEFINE REQUIRED POINT.
       X=XPAGE(ICORE,ITYPE)
       Y=YPAGE(ICORE,ITYPE)
       RETURN
-   40 FORMAT(15H XYPAGE..Index=,I6,' (MUST be 1 TO',I6,')')
+   40 FORMAT(' XYPAGE..Index=',I6,' (MUST be 1 TO',I6,')')
       END
       SUBROUTINE BANDIT
 C=======================================================================
