@@ -3141,7 +3141,7 @@ C-----IT ON ISCRE.
   300 FORMAT(1X,78('-')/' MT=',I4,' No Contributing Sections.',
      1 ' Will Use and Output Original MT=',I4,'.')
   310 FORMAT(I3,I4,2I9,' WARNING...Section Required for Summation',
-     1 9H CREATED./23X,'           Cannot be Added to Sum.')
+     1 ' CREATED.'/23X,'           Cannot be Added to Sum.')
       END
       SUBROUTINE PASS4
 C=======================================================================
