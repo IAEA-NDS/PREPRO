@@ -1791,7 +1791,7 @@ C-----CHECK LEGENDRE COEFFICIENTS BETWEEN -1 TO 1.
   300 CONTINUE
   310 RETURN
   320 FORMAT(' Coefficients Modified to Eliminate Negative Value',
-     1 1HS/' Index   Old Value   New Value    per-cent Change')
+     1 'S'/' Index   Old Value   New Value    per-cent Change')
   330 FORMAT(I6,3F12.6)
   340 FORMAT(I7,I5,I4,11A1,I5,17X,I11,F11.6)
   350 FORMAT(I7,I5,I4,11A1,I5,' (',I4,')',10X,I11,F11.6)
